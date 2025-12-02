@@ -1,0 +1,1 @@
+import express from 'express';import Order from '../models/Order.js';const r=express.Router();r.post('/place',async(req,res)=>{await Order.create(req.body);res.json({message:'Order Placed'})});export default r;

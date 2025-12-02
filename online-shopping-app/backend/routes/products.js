@@ -1,0 +1,1 @@
+import express from 'express';import Product from '../models/Product.js';const r=express.Router();r.get('/',async(req,res)=>res.json(await Product.find()));r.post('/add',async(req,res)=>{await Product.create(req.body);res.json({message:'Product Added'})});export default r;

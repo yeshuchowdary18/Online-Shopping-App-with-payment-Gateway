@@ -1,0 +1,1 @@
+import express from 'express';const r=express.Router();r.post('/pay',(req,res)=>res.json({status:'success',transactionId:'TXN'+Date.now(),amount:req.body.amount}));export default r;
